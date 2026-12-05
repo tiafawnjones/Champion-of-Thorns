@@ -435,3 +435,29 @@ img.guide-image { aspect-ratio: 1.8; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Reader Room: prioritize direct book links, with equal-sized review actions. */
+.reviews-first { padding-block: clamp(1.8rem, 4vw, 3.75rem); }
+.review-intro { max-width: 48rem; }
+.review-intro h1 { margin-block: .65rem .8rem; font-size: clamp(3.1rem, 6vw, 5.25rem); letter-spacing: -.047em; }
+.review-intro h1 em { color: #526a4e; }
+.review-intro > p:not(.eyebrow) { line-height: 1.55; }
+.review-actions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; margin-top: 1.3rem; }
+.review-actions .button { width: 100%; min-width: 0; min-height: 3.25rem; padding: .75rem .55rem; text-align: center; }
+.review-follow { margin-top: 1rem; }
+.reader-jumps { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.5rem; padding-block: 1rem; margin-top: .8rem; border-top: 1px solid var(--light-rule); }
+.reader-jumps a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--body-ink); font-size: .93rem; }
+.review-listings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
+.review-listings .listing { border-bottom: 1px solid var(--light-rule); }
+.review-listings .reader-book-link { grid-column: 1 / -1; justify-self: start; }
+.reader-bookmarks .room-copy h2 { margin-block: .9rem 1.2rem; }
+.reader-bookmarks .room-copy h2 em { color: #526a4e; }
+#book-club, #bookmarks { scroll-margin-top: 1rem; }
+@media (max-width: 700px) {
+  .reviews-first { padding-block: 1.75rem 2.1rem; }
+  .review-intro h1 { font-size: clamp(2.8rem, 10.5vw, 4rem); }
+  .review-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin-top: 1.1rem; }
+  .review-actions .button { min-height: 3.1rem; font-size: .93rem; }
+  .review-listings { grid-template-columns: 1fr; }
+  .reader-jumps { gap: .2rem 1rem; padding-block: .5rem; }
+}
