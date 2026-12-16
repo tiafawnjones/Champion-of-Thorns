@@ -54,15 +54,3 @@ tabs.forEach((tab, index) => {
 selectEntry(0);
 selectLinkedEntry();
 window.addEventListener("hashchange", selectLinkedEntry);
-
-// Warm the illustrations when the reader approaches the guide so tabs change immediately.
-if ("IntersectionObserver" in window) {
-  const observer = new IntersectionObserver(entries => {
-    if (!entries.some(entry => entry.isIntersecting)) return;
-    for (const image of document.querySelectorAll(".guide-panel img[loading]")) {
-      image.loading = "eager";
-    }
-    observer.disconnect();
-  }, { rootMargin: "400px" });
-  observer.observe(tabList);
-}
