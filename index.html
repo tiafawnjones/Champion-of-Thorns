@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b15">
   <title>Tia Jones | Champion of Thorns</title>
-  <meta name="description" content="Discover Champion of Thorns, the forthcoming adult romantasy by Tia Jones. Explore Averen, discover the original character art, and visit the reader room.">
+  <meta name="description" content="Discover Champion of Thorns by Tia Jones, coming in hardcover February 23, 2027, from Tia Jones Books. Explore Averen, original art and the reader room.">
   <link rel="canonical" href="https://tiajonesbooks.com/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
@@ -30,14 +30,42 @@
           "sameAs": "https://www.goodreads.com/user/show/73526766-tia-jones"
         },
         {
+          "@type": "Organization",
+          "@id": "https://tiajonesbooks.com/#publisher",
+          "name": "Tia Jones Books"
+        },
+        {
           "@type": "Book",
           "@id": "https://tiajonesbooks.com/#champion-of-thorns",
           "name": "Champion of Thorns",
+          "url": "https://tiajonesbooks.com/#champion-of-thorns",
           "author": { "@id": "https://tiajonesbooks.com/#about" },
-          "isbn": "9798982772800",
+          "publisher": { "@id": "https://tiajonesbooks.com/#publisher" },
           "inLanguage": "en",
           "genre": "Adult romantasy",
-          "sameAs": ["https://www.goodreads.com/book/show/268320460-champion-of-thorns", "https://app.thestorygraph.com/books/c2b4e3cc-a79c-47e0-b7b3-d36e853bf719"]
+          "sameAs": ["https://www.goodreads.com/book/show/268320460-champion-of-thorns", "https://app.thestorygraph.com/books/c2b4e3cc-a79c-47e0-b7b3-d36e853bf719"],
+          "workExample": [
+            {
+              "@type": "Book",
+              "@id": "https://tiajonesbooks.com/#champion-of-thorns-paperback",
+              "name": "Champion of Thorns",
+              "bookFormat": "https://schema.org/Paperback",
+              "isbn": "9798982772800",
+              "inLanguage": "en",
+              "description": "Planned paperback edition; release date to be announced."
+            },
+            {
+              "@type": "Book",
+              "@id": "https://tiajonesbooks.com/#champion-of-thorns-hardcover",
+              "name": "Champion of Thorns",
+              "bookFormat": "https://schema.org/Hardcover",
+              "isbn": "9798982772817",
+              "inLanguage": "en",
+              "publisher": { "@id": "https://tiajonesbooks.com/#publisher" },
+              "datePublished": "2027-02-23",
+              "description": "6 × 9-inch case-laminate hardcover printed on groundwood paper."
+            }
+          ]
         }
       ]
     }
@@ -107,16 +135,17 @@
           <a class="button button-ink" href="https://www.goodreads.com/book/show/268320460-champion-of-thorns">Add to your Goodreads shelf</a>
           <details class="publication" id="publication-announcement" open>
             <summary>
-              <span>Publication announcement<small class="release-date">Tentative release · <time datetime="2027-02-23">February 23, 2027</time></small></span>
+              <span>Publication announcement<small class="release-date">Hardcover release · <time datetime="2027-02-23">February 23, 2027</time></small></span>
               <span class="expand-icon" aria-hidden="true"></span>
             </summary>
-            <p>Tia Jones will independently publish <em>Champion of Thorns</em>. Print distribution is planned through IngramSpark.</p>
+            <p><em>Champion of Thorns</em> will be independently published under the Tia Jones Books imprint. Print distribution is planned through IngramSpark.</p>
             <dl>
               <dt>Genre</dt><dd>Adult romantasy</dd>
-              <dt>Format</dt><dd>Paperback planned</dd>
+              <dt>Imprint</dt><dd>Tia Jones Books</dd>
               <dt>Language</dt><dd>English</dd>
               <dt>Status</dt><dd>Forthcoming</dd>
-              <dt>ISBN</dt><dd>979-8-9827728-0-0</dd>
+              <dt id="champion-of-thorns-hardcover">Hardcover</dt><dd>6 × 9 inches · Case laminate<br>Groundwood paper<br>ISBN 979-8-9827728-1-7</dd>
+              <dt id="champion-of-thorns-paperback">Paperback</dt><dd>Planned<br>ISBN 979-8-9827728-0-0<br>Release date to be announced</dd>
             </dl>
           </details>
         </div>
