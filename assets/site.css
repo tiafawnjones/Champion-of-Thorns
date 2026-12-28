@@ -541,3 +541,73 @@ img.guide-image { aspect-ratio: 1.8; }
   .book-layout .cover-announcement { grid-row: 2; }
   .guide-content .guide-panel { margin-top: 0; }
 }
+
+/* Early reader praise — restrained editorial layout, using the site's established palette. */
+.reader-praise {
+  padding-block: clamp(3.25rem, 6.5vw, 6rem);
+  background: radial-gradient(ellipse at 50% 0%, #263a2c, var(--forest) 69%);
+  color: var(--ivory);
+  border-block: 1px solid #445247;
+}
+.reader-praise h2 {
+  max-width: 55rem;
+  margin-inline: auto;
+  text-align: center;
+  font-size: clamp(2.75rem, 4.5vw, 4.7rem);
+}
+.reader-praise h2 em { color: var(--gold); }
+.reader-praise figure { margin: 0; }
+.reader-praise .praise-feature {
+  padding: clamp(1.7rem, 3.5vw, 3rem) clamp(.1rem, 3vw, 3rem);
+  max-width: 58rem;
+  margin: clamp(1.65rem, 3.5vw, 2.8rem) auto 0;
+  text-align: center;
+  border-block: 1px solid #87774f;
+}
+.praise-feature blockquote {
+  font-size: clamp(1.85rem, 3.3vw, 3.35rem);
+  font-style: italic;
+  line-height: 1.19;
+  text-wrap: pretty;
+}
+.reader-praise figcaption {
+  color: var(--gold);
+  font-size: .91rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-top: 1rem;
+}
+.reader-praise figcaption span { color: #d3d9cc; font-weight: 400; }
+.praise-grid, .reaction-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin: clamp(1.5rem, 3vw, 2.5rem) auto 0;
+  background: #52614f;
+  border: 1px solid #52614f;
+  max-width: 68rem;
+}
+.reader-praise .praise-quote {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(1.35rem, 3vw, 2.35rem);
+  background: #192e23;
+}
+.praise-quote blockquote {
+  font-size: clamp(1.52rem, 2.1vw, 2.1rem);
+  font-style: italic;
+  line-height: 1.28;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+.reader-praise .praise-link { display: table; margin: 1.65rem auto 0; color: var(--gold); }
+.reader-praise .praise-link:hover { color: var(--ivory); }
+.reader-praise :focus-visible { outline-color: #f9d88f; }
+#early-reader-praise, #early-reader-reactions { scroll-margin-top: 1rem; }
+@media (max-width: 700px) {
+  .praise-grid, .reaction-grid { grid-template-columns: 1fr; }
+  .reader-praise h2 { text-align: left; }
+  .reader-praise .praise-feature { text-align: left; }
+  .reader-praise .praise-link { margin-inline: 0; }
+}
