@@ -73,6 +73,14 @@
       ]
     }
   </script>
+  <style>
+    .preorder-announcement { background: var(--gold); color: #19231a; text-align: center; }
+    .preorder-announcement a { display: block; padding-block: .72rem; font-size: .95rem; line-height: 1.45; text-decoration: none; }
+    .preorder-announcement a:hover { text-decoration: underline; }
+    .preorder-announcement a:focus-visible { outline-offset: -3px; }
+    .preorder-announcement strong { font-weight: 750; }
+    @media (max-width: 540px) { .preorder-announcement span { display: block; } }
+  </style>
   <script src="/assets/field-guide.js" defer></script>
 </head>
 <body>
@@ -94,6 +102,11 @@
   </header>
 
   <main id="main">
+    <aside class="preorder-announcement" aria-label="Preorder announcement">
+      <div class="container">
+        <a href="#shop"><strong>Preorders open <time datetime="2027-01-01">Friday, January 1, 2027</time>!</strong> <span>Available on TiaJonesBooks.com and Amazon.</span></a>
+      </div>
+    </aside>
     <header class="hero">
       <div class="hero-content hero-art-layout container">
         <div class="hero-copy">
@@ -162,7 +175,7 @@
         <div class="shop-intro">
           <p class="eyebrow ruled">The bookshop</p>
           <h2 id="shop-title">Get your <em>copy</em></h2>
-          <p>Bring a little of Averen home. <em>Champion of Thorns</em> releases February 23, 2027.</p>
+          <p><strong>Preorders open <time datetime="2027-01-01">Friday, January 1, 2027</time>, on TiaJonesBooks.com and Amazon.</strong> <em>Champion of Thorns</em> releases February 23, 2027.</p>
         </div>
         <div class="shop-layout">
           <article class="signed-edition" id="signed-hardcover" aria-labelledby="signed-title">
@@ -191,7 +204,7 @@
             <div class="shop-edition"><strong>Hardcover</strong><span>ISBN 979-8-9827728-1-7</span></div>
             <div class="shop-edition"><strong>Paperback</strong><span>ISBN 979-8-9827728-0-0</span></div>
             <div class="shop-edition"><strong>Ebook</strong><span>ISBN 979-8-9827728-2-4</span></div>
-            <p>Retailer purchase links will be added when available.</p>
+            <p>Amazon preorders open <time datetime="2027-01-01">Friday, January 1, 2027</time>. Purchase links will be added when available.</p>
           </article>
         </div>
       </div>
