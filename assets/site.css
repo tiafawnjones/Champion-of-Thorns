@@ -663,3 +663,21 @@ img.guide-image { aspect-ratio: 1.8; }
   .header-inner { grid-template-columns: 1fr; gap: .15rem; padding-top: .75rem; }
   .main-nav { justify-content: flex-start; flex-wrap: wrap; gap: .15rem 1.4rem; }
 }
+
+/* Tia Jones Books — approved botanical identity */
+.brand-lockup { gap: .48rem; flex-shrink: 0; max-width: 100%; }
+.brand-lockup .brand-monogram { width: clamp(2.15rem, 3.5vw, 2.85rem); height: auto; flex: none; }
+.brand-lockup .brand-wordmark { width: clamp(7.1rem, 12vw, 10rem); height: auto; flex: none; }
+.site-footer .brand-lockup .brand-monogram { width: 2.35rem; }
+.site-footer .brand-lockup .brand-wordmark { width: 8.15rem; }
+.signed-brand-monogram { width: 76px; height: 76px; }
+.author-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 18rem); gap: clamp(1.8rem, 5vw, 5rem); }
+.author-brand-logo { width: min(100%, 18rem); height: auto; justify-self: center; align-self: center; }
+@media (max-width: 700px) {
+  .brand-lockup .brand-monogram { width: 2.4rem; }
+  .brand-lockup .brand-wordmark { width: 8.35rem; }
+  .author-layout { grid-template-columns: 1fr; gap: 1.25rem; }
+  .author-brand-logo { width: min(64%, 13rem); }
+  .site-footer .brand-lockup .brand-monogram { width: 2rem; }
+  .site-footer .brand-lockup .brand-wordmark { width: 7.25rem; }
+}
