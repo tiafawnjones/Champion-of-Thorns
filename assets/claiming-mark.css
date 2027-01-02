@@ -1,0 +1,54 @@
+/* The same ornament appears above the chapters in Champion of Thorns. */
+.book-section:has(.chapter-divider) { padding-bottom: 0; }
+.chapter-divider {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  width: min(80%, 30rem);
+  margin-inline: auto;
+  padding-block: clamp(2rem, 4vw, 3.75rem);
+}
+.chapter-divider::before, .chapter-divider::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(to right, transparent, #aa9467);
+}
+.chapter-divider::after { transform: scaleX(-1); }
+.chapter-divider img {
+  width: clamp(6.5rem, 10vw, 8rem);
+  height: auto;
+  mix-blend-mode: multiply;
+  opacity: .82;
+}
+.chapter-divider:is(:hover, :focus-visible) img { opacity: 1; }
+
+.claiming-mark {
+  display: grid;
+  justify-items: center;
+  gap: .8rem;
+  width: min(100%, 19rem);
+  margin: 1.1rem auto 1.4rem;
+  padding: .5rem;
+  color: var(--gold);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font: 500 .92rem/1.4 var(--sans);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.claiming-mark svg { width: 100%; height: auto; overflow: visible; }
+.claiming-mark span { border-bottom: 1px solid #bda77b; padding-bottom: .1rem; }
+.mark-light {
+  opacity: 0;
+  filter: drop-shadow(0 0 2px #ffd062) drop-shadow(0 0 7px #ffb62c) drop-shadow(0 0 16px #eea72999);
+  transition: opacity .55s ease;
+}
+.claiming-mark:is(:focus-visible, [aria-pressed="true"]):not(.resting) .mark-light { opacity: 1; }
+@media (hover: hover) {
+  .claiming-mark:hover:not(.resting) .mark-light { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mark-light { transition: none; }
+}

@@ -54,3 +54,18 @@ tabs.forEach((tab, index) => {
 selectEntry(0);
 selectLinkedEntry();
 window.addEventListener("hashchange", selectLinkedEntry);
+
+// A tap or key press keeps the light on after the preview ends.
+const mark = document.querySelector(".claiming-mark");
+if (mark) {
+  const cue = mark.querySelector("span");
+  mark.addEventListener("click", () => {
+    const lit = mark.getAttribute("aria-pressed") !== "true";
+    mark.setAttribute("aria-pressed", String(lit));
+    cue.textContent = lit ? "Let the mark rest" : "Awaken the mark";
+    mark.classList.toggle("resting", !lit);
+  });
+  const resetPreview = () => mark.classList.remove("resting");
+  mark.addEventListener("pointerenter", resetPreview);
+  mark.addEventListener("focus", resetPreview);
+}

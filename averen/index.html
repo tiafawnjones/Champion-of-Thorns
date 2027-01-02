@@ -19,8 +19,9 @@
   <meta property="og:image:alt" content="Official front cover of Champion of Thorns by Tia Jones.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/assets/pages.css">
+  <link rel="stylesheet" href="/assets/claiming-mark.css">
   <script src="/assets/pages.js" defer></script>
-  <script src="/assets/field-guide.js" defer></script>
+  <script src="/assets/field-guide.js?v=claiming-mark" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -86,6 +87,37 @@
           <div class="guide-text">
             <h2 id="claiming-title">Beneath the thorns</h2>
             <p>At rest, the mark is a single thorn band above the joint of Tressa’s right wrist. When magic stirs, a second pattern appears.</p>
+            <button type="button" class="claiming-mark" aria-label="Illuminate the Claiming mark" aria-pressed="false">
+              <svg viewBox="0 0 384 229" width="384" height="229" aria-hidden="true" focusable="false">
+                <defs>
+                  <!-- Turn the chapter ornament's white paper transparent. Keep the original strokes. -->
+                  <filter id="mark-ink" color-interpolation-filters="sRGB">
+                    <feColorMatrix values="0 0 0 0 .91
+                                           0 0 0 0 .86
+                                           0 0 0 0 .71
+                                          -1.45 0 0 0 1.45"/>
+                  </filter>
+                  <filter id="mark-gold" color-interpolation-filters="sRGB">
+                    <feColorMatrix values="0 0 0 0 1
+                                           0 0 0 0 .85
+                                           0 0 0 0 .44
+                                          -3 0 0 0 3"/>
+                  </filter>
+                  <!-- Restrict the light to the star in the illustration, beneath the thorns. -->
+                  <clipPath id="seven-points">
+                    <path d="M186 41 L192 4 198 40 186 41 Z
+                             M186 48 L198 46 209 92 277 50 220 126 301 134 220 142 232 168 212 174 191 151 180 164 163 156 163 142 87 134 162 126 112 57 173 92 Z
+                             M149 187 L164 180 136 219 Z M220 185 L234 182 249 219 Z"/>
+                  </clipPath>
+                </defs>
+                <image href="/assets/claiming-mark.png" width="384" height="229" filter="url(#mark-ink)"/>
+                <g class="mark-light">
+                  <image href="/assets/claiming-mark.png" width="384" height="229"
+                         filter="url(#mark-gold)" clip-path="url(#seven-points)"/>
+                </g>
+              </svg>
+              <span aria-hidden="true">Awaken the mark</span>
+            </button>
             <blockquote>“Fine gold lines open under the thornwork, crossing its curves instead of following them, seven points spreading around a small center.”<cite>Chapter four</cite></blockquote>
           </div>
         </div>
