@@ -15,8 +15,8 @@
   <meta property="og:title" content="Champion of Thorns | Tia Jones">
   <meta property="og:description" content="She would do anything to get home. Even become someone else’s Champion.">
   <meta property="og:url" content="https://tiajonesbooks.com/">
-  <meta property="og:image" content="https://tiajonesbooks.com/assets/character-art-social.jpg">
-  <meta property="og:image:alt" content="Champion of Thorns by Tia Jones, featuring Tia’s original illustration of Tressa and her friends.">
+  <meta property="og:image" content="https://tiajonesbooks.com/assets/champion-of-thorns-cover.jpg">
+  <meta property="og:image:alt" content="Official front cover of Champion of Thorns by Tia Jones.">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
     {
@@ -44,6 +44,7 @@
           "publisher": { "@id": "https://tiajonesbooks.com/#publisher" },
           "inLanguage": "en",
           "genre": "Adult romantasy",
+          "image": "https://tiajonesbooks.com/assets/champion-of-thorns-cover.jpg",
           "sameAs": ["https://www.goodreads.com/book/show/268320460-champion-of-thorns", "https://app.thestorygraph.com/books/c2b4e3cc-a79c-47e0-b7b3-d36e853bf719"],
           "workExample": [
             {
@@ -80,6 +81,9 @@
     .preorder-announcement a:focus-visible { outline-offset: -3px; }
     .preorder-announcement strong { font-weight: 750; }
     @media (max-width: 540px) { .preorder-announcement span { display: block; } }
+    .official-book-cover { width: min(100%, 28rem); margin: 0 auto; }
+    .official-book-cover a { display: block; }
+    .official-book-cover img { display: block; width: 100%; height: auto; box-shadow: 0 16px 36px rgb(17 28 20 / 22%); }
   </style>
   <script src="/assets/field-guide.js" defer></script>
 </head>
@@ -139,11 +143,11 @@
 
     <section class="paper book-section" id="champion-of-thorns" aria-labelledby="book-title">
       <div class="book-layout container">
-        <div class="cover-announcement">
-          <p class="eyebrow">Cover reveal</p>
-          <p class="cover-announcement-title">Coming <em>soon</em></p>
-          <p>The official cover will be revealed here.</p>
-        </div>
+        <figure class="official-book-cover">
+          <a href="/assets/champion-of-thorns-cover.jpg" aria-label="View the Champion of Thorns cover at full size">
+            <img src="/assets/champion-of-thorns-cover.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Official front cover of Champion of Thorns by Tia Jones">
+          </a>
+        </figure>
         <div class="book-copy">
           <p class="eyebrow ruled">The book</p>
           <h2 id="book-title">Champion <em>of Thorns</em></h2>
