@@ -1,0 +1,95 @@
+/* Shared public pages. The private hub keeps its own layout. */
+body { min-height: 100svh; display: flex; flex-direction: column; }
+main { flex: 1; display: flex; flex-direction: column; }
+main > :only-child, .world-section { flex: 1; }
+.main-nav { gap: clamp(1rem, 2vw, 2rem); }
+.main-nav a.member-login {
+  gap: .55rem;
+  color: var(--gold);
+  border-left: 1px solid #596252;
+  padding-left: clamp(1rem, 2vw, 2rem);
+}
+.menu-toggle {
+  border: 1px solid #787b60;
+  border-radius: 3px;
+  font: 550 .95rem var(--sans);
+  color: var(--gold);
+  background: transparent;
+  padding: .6rem .85rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+.menu-toggle::after { content: "+"; padding-left: .55rem; }
+.menu-toggle[aria-expanded="true"]::after { content: "−"; }
+.footer-inner nav { gap: .1rem 1.5rem; justify-content: center; }
+.footer-inner small { white-space: nowrap; }
+
+.official-book-cover { width: min(100%, 24rem, 47svh); justify-self: center; }
+.official-book-cover a, .official-book-cover img, .book-art img, .signed-mark img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.official-book-cover img, .signed-mark img {
+  box-shadow: 0 1.4rem 2.8rem #03090580, 0 0 0 1px #e4c58d40;
+}
+.launch-date { color: var(--gold); margin-top: 1.45rem; font-size: 1.05rem; }
+.hero-actions { margin-top: 1.3rem; }
+.page-title { font-size: clamp(3rem, 5.3vw, 5.6rem); letter-spacing: -.047em; margin-block: .9rem 1.4rem; }
+.page-title em { color: #526a4e; }
+.world-section .page-title em { color: var(--gold); }
+.world-section .page-title { margin-bottom: 0; }
+.guide-text h2 { margin-bottom: .85rem; font-size: clamp(2.1rem, 3vw, 3rem); letter-spacing: -.037em; }
+.book-art { width: min(100%, 26rem); justify-self: center; }
+.book-art img { border: 1px solid #a89870; }
+.book-art figcaption { margin-top: .6rem; font-size: .85rem; color: var(--body-ink); }
+.book-actions { display: flex; gap: .75rem 1.4rem; align-items: center; flex-wrap: wrap; margin-top: 1.35rem; }
+.book-actions .button { margin: 0; }
+.edition-title { font-size: clamp(2rem, 3vw, 2.8rem); margin-block: .6rem 1.1rem; letter-spacing: -.037em; }
+.retail-editions > p { margin-top: 1rem; }
+.retail-editions .button { text-align: center; }
+#reader-signups .reader-layout { align-items: stretch; gap: 1.5rem; }
+#reader-signups .retail-editions { display: flex; flex-direction: column; }
+#reader-signups .retail-editions > div { flex: 1; }
+.author-section { display: grid; align-content: center; }
+.author-copy a { overflow-wrap: anywhere; }
+
+@media (max-width: 68rem) {
+  .header-inner { min-height: 4.4rem; grid-template-columns: 1fr auto; padding-block: .65rem; gap: 0 .5rem; }
+  .main-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1rem;
+    padding-block: .65rem .25rem;
+  }
+  .main-nav a, .main-nav a.member-login {
+    border: 0;
+    border-top: 1px solid var(--dark-rule);
+    padding: .5rem 0;
+    white-space: normal;
+    min-height: 2.8rem;
+  }
+  .footer-inner { display: grid; grid-template-columns: 1fr auto; gap: .7rem; }
+  .footer-inner nav { grid-row: 2; grid-column: 1 / -1; justify-content: start; }
+}
+@media (max-width: 44rem) {
+  .hero .hero-art-layout { padding-block: 2.3rem; grid-template-columns: 1fr; gap: 2rem; }
+  .hero-copy { text-align: center; }
+  .hero .eyebrow, .hero-actions { justify-content: center; }
+  .hero .ruled::after { content: ""; width: 2.15rem; height: 1px; background: currentColor; opacity: .8; }
+  .official-book-cover { width: min(65%, 16rem); }
+  .book-layout { grid-template-columns: 1fr; }
+  .book-art { grid-row: 2; width: min(90%, 22rem); }
+  .page-title { font-size: clamp(2.7rem, 11vw, 4rem); }
+  .publication dl { grid-template-columns: minmax(5rem, 30%) 1fr; overflow-wrap: anywhere; }
+  .book-section, .world-section, .shop-section, .author-section { padding-block: 2.8rem; }
+  .footer-inner nav { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 23rem) {
+  .header-inner .brand-wordmark { width: 7.1rem; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .footer-inner small { justify-self: start; }
+  .hero h1 { font-size: 16vw; }
+}
