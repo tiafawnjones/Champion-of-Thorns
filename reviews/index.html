@@ -20,6 +20,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/assets/pages.css">
   <script src="/assets/pages.js" defer></script>
+  <style>
+    #retailers li a { display: inline-block; padding-block: .5rem; color: #244832; font-weight: 550; }
+    #retailers li a:hover { color: var(--bronze); }
+    #retailers ul { gap: .1rem 1rem; }
+    @media (max-width: 24rem) { #retailers ul { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -72,10 +78,27 @@
             <p>The BookBub link will be added when the book listing is available.</p>
             <ul><li>BookBub</li></ul>
           </details>
-          <details class="listing">
+          <details class="listing" id="retailers">
             <summary>Bookshops &amp; retailers<span class="expand-icon" aria-hidden="true"></span></summary>
-            <p>Listings depend on the edition and region.</p>
-            <ul><li>Amazon</li><li>Barnes &amp; Noble</li><li>Apple Books</li><li>Google Play Books</li><li>Kobo</li><li>Books-A-Million</li><li>Walmart</li><li>Target</li><li>ThriftBooks</li><li>Indigo</li><li>Waterstones</li></ul>
+            <p><strong>Preorder <em>Champion of Thorns</em></strong></p>
+            <ul>
+              <li><a href="https://books2read.com/u/xgEKqe?store=amazon&amp;format=EBOOK">Kindle on Amazon</a></li>
+              <li><a href="https://square.link/u/GGILivXm">Signed hardcover from Tia</a> (U.S. only)</li>
+            </ul>
+            <p><strong>Search other stores</strong></p>
+            <p>These links search for the book by title and author. Availability varies by store and region.</p>
+            <ul aria-label="Search for Champion of Thorns by Tia Jones">
+              <li><a href="https://www.barnesandnoble.com/s/Champion%20of%20Thorns%20Tia%20Jones" aria-label="Search Barnes &amp; Noble for Champion of Thorns">Barnes &amp; Noble</a></li>
+              <li><a href="https://books.apple.com/us/search?term=Champion%20of%20Thorns%20Tia%20Jones" aria-label="Search Apple Books for Champion of Thorns">Apple Books</a></li>
+              <li><a href="https://play.google.com/store/search?q=Champion%20of%20Thorns%20Tia%20Jones&amp;c=books" aria-label="Search Google Play Books for Champion of Thorns">Google Play Books</a></li>
+              <li><a href="https://www.kobo.com/us/en/search?query=Champion%20of%20Thorns%20Tia%20Jones" aria-label="Search Kobo for Champion of Thorns">Kobo</a></li>
+              <li><a href="https://www.booksamillion.com/search?query=Champion%20of%20Thorns%20Tia%20Jones" aria-label="Search Books-A-Million for Champion of Thorns">Books-A-Million</a></li>
+              <li><a href="https://www.walmart.com/search?q=Champion%20of%20Thorns%20Tia%20Jones" aria-label="Search Walmart for Champion of Thorns">Walmart</a></li>
+              <li><a href="https://www.target.com/s?searchTerm=Champion%20of%20Thorns%20Tia%20Jones" aria-label="Search Target for Champion of Thorns">Target</a></li>
+              <li><a href="https://www.thriftbooks.com/browse/?b.search=Champion%20of%20Thorns%20Tia%20Jones" aria-label="Search ThriftBooks for Champion of Thorns">ThriftBooks</a></li>
+              <li><a href="https://www.indigo.ca/en-ca/search?q=Champion%20of%20Thorns%20Tia%20Jones" aria-label="Search Indigo for Champion of Thorns">Indigo</a></li>
+              <li><a href="https://www.waterstones.com/books/search/term/champion+of+thorns+tia+jones" aria-label="Search Waterstones for Champion of Thorns">Waterstones</a></li>
+            </ul>
           </details>
           <a class="reader-book-link" href="/champion-of-thorns/">View the book and publication details</a>
         </div>
